@@ -1,6 +1,6 @@
 # App Info
 
 **Project name:** Git Project  
-**Technology:** React Native  
+**Technology:** React Native.  
 **ID:** 123456
 
