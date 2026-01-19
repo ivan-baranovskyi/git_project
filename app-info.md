@@ -1,6 +1,6 @@
 # App Info
 
-**Назва проєкту:** Git Project  
-**Технологія:** React Native  
-**Номер індексу:** 123456
+**Project name:** Git Project  
+**Technology:** React Native  
+**ID:** 123456
 
